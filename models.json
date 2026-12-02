@@ -1,0 +1,548 @@
+{
+  "schema": "verified-ai-model-catalog-v1",
+  "catalog_version": "2026-11-22",
+  "exported_on": "2026-12-01",
+  "currency": "USD",
+  "unit": "per 1M tokens",
+  "disclaimer": "List prices verified from official provider pricing pages on verified_on. Provider invoices are always the source of truth.",
+  "maintained_by": "Sansidera LLC (https://mintk.io)",
+  "models": [
+    {
+      "id": "gpt-6.2-astra",
+      "upstream_id": "gpt-6.2-astra",
+      "provider": "openai",
+      "context_tokens": 1050000,
+      "input_usd_per_1m": 8,
+      "output_usd_per_1m": 40,
+      "cached_input_usd_per_1m": 0.4,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://developers.openai.com/api/docs/models",
+      "note": null
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "upstream_id": "gpt-6.2-sol",
+      "provider": "openai",
+      "context_tokens": 1050000,
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 10,
+      "cached_input_usd_per_1m": 0.1,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://developers.openai.com/api/docs/models",
+      "note": null
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "upstream_id": "gpt-6.1-terra",
+      "provider": "openai",
+      "context_tokens": 1050000,
+      "input_usd_per_1m": 1,
+      "output_usd_per_1m": 5,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-19",
+      "source": "https://developers.openai.com/api/docs/models",
+      "note": null
+    },
+    {
+      "id": "gpt-6-astra",
+      "upstream_id": "gpt-6-astra",
+      "provider": "openai",
+      "context_tokens": 1050000,
+      "input_usd_per_1m": 10,
+      "output_usd_per_1m": 50,
+      "cached_input_usd_per_1m": 1,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-19",
+      "source": "https://developers.openai.com/api/docs/models",
+      "note": null
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "upstream_id": "gpt-6.1-sol",
+      "provider": "openai",
+      "context_tokens": 1050000,
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 10,
+      "cached_input_usd_per_1m": 0.1,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-19",
+      "source": "https://developers.openai.com/api/docs/models",
+      "note": null
+    },
+    {
+      "id": "gpt-6-luna",
+      "upstream_id": "gpt-6-luna",
+      "provider": "openai",
+      "context_tokens": 1050000,
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.5,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-19",
+      "source": "https://developers.openai.com/api/docs/models",
+      "note": null
+    },
+    {
+      "id": "claude-opus-5-5",
+      "upstream_id": "claude-opus-5-5",
+      "provider": "anthropic",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 4,
+      "output_usd_per_1m": 20,
+      "cached_input_usd_per_1m": 0.2,
+      "cache_write_usd_per_1m": 5,
+      "cache_write_1h_usd_per_1m": 8,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-19",
+      "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "note": null
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "upstream_id": "claude-sonnet-5-5",
+      "provider": "anthropic",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 10,
+      "cached_input_usd_per_1m": 0.1,
+      "cache_write_usd_per_1m": 2.5,
+      "cache_write_1h_usd_per_1m": 4,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-19",
+      "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "note": null
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "upstream_id": "claude-haiku-5-5",
+      "provider": "anthropic",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.5,
+      "cached_input_usd_per_1m": 0.01,
+      "cache_write_usd_per_1m": 0.125,
+      "cache_write_1h_usd_per_1m": 0.2,
+      "long_context_tier": {
+        "above_input_tokens": 100000,
+        "input": 0.5,
+        "output": 2.5,
+        "cached_input": 0.05,
+        "cache_write": 0.625,
+        "cache_write_1h": 1
+      },
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-19",
+      "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "note": "Provider lists this price as 'from'; actual rate can be higher."
+    },
+    {
+      "id": "gemini-4-argon",
+      "upstream_id": "gemini-4-argon",
+      "provider": "google",
+      "context_tokens": 1048576,
+      "input_usd_per_1m": 4,
+      "output_usd_per_1m": 20,
+      "cached_input_usd_per_1m": 0.2,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "note": null
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "upstream_id": "gemini-3.8-flash",
+      "provider": "google",
+      "context_tokens": 1048576,
+      "input_usd_per_1m": 0.75,
+      "output_usd_per_1m": 3.75,
+      "cached_input_usd_per_1m": 0.075,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [
+        {
+          "effective": "2027-01-01",
+          "input_usd_per_1m": 1.5,
+          "output_usd_per_1m": 7.5,
+          "cached_input_usd_per_1m": 0.15
+        }
+      ],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "note": null
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "upstream_id": "gemini-3.5-flash-lite",
+      "provider": "google",
+      "context_tokens": 1048576,
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 2.5,
+      "cached_input_usd_per_1m": 0.03,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "note": null
+    },
+    {
+      "id": "deepseek-flash",
+      "upstream_id": "deepseek-flash",
+      "provider": "deepseek",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-19",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "note": "Peak rate; off-peak is half."
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "upstream_id": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 1.32,
+      "output_usd_per_1m": 3.96,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-19",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "note": "Peak rate; off-peak is half."
+    },
+    {
+      "id": "grok-4.7",
+      "upstream_id": "grok-4.7",
+      "provider": "xai",
+      "context_tokens": 500000,
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 6,
+      "cached_input_usd_per_1m": 0.5,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": {
+        "above_input_tokens": 199999,
+        "input": 4,
+        "output": 12,
+        "cached_input": 1
+      },
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://docs.x.ai/docs/models",
+      "note": null
+    },
+    {
+      "id": "groq/gpt-oss-120b",
+      "upstream_id": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "context_tokens": 131072,
+      "input_usd_per_1m": 0.15,
+      "output_usd_per_1m": 0.6,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-19",
+      "source": "https://console.groq.com/docs/models",
+      "note": null
+    },
+    {
+      "id": "mistral-large-4",
+      "upstream_id": "mistral-large-4",
+      "provider": "mistral",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 0.7,
+      "output_usd_per_1m": 2.1,
+      "cached_input_usd_per_1m": 0.07,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-21",
+      "source": "https://docs.mistral.ai/models/mistral-large-4-0",
+      "note": null
+    },
+    {
+      "id": "mistral-medium-3-5",
+      "upstream_id": "mistral-medium-3-5",
+      "provider": "mistral",
+      "context_tokens": 256000,
+      "input_usd_per_1m": 1.5,
+      "output_usd_per_1m": 7.5,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": "2027-04-30",
+      "verified_on": "2026-10-22",
+      "source": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
+      "note": null
+    },
+    {
+      "id": "mistral-small-2603",
+      "upstream_id": "mistral-small-2603",
+      "provider": "mistral",
+      "context_tokens": 256000,
+      "input_usd_per_1m": 0.15,
+      "output_usd_per_1m": 0.6,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-22",
+      "source": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+      "note": null
+    },
+    {
+      "id": "codestral-2508",
+      "upstream_id": "codestral-2508",
+      "provider": "mistral",
+      "context_tokens": 128000,
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 0.9,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-22",
+      "source": "https://docs.mistral.ai/models/codestral-25-08",
+      "note": null
+    },
+    {
+      "id": "groq/gpt-oss-20b",
+      "upstream_id": "openai/gpt-oss-20b",
+      "provider": "groq",
+      "context_tokens": 131072,
+      "input_usd_per_1m": 0.075,
+      "output_usd_per_1m": 0.3,
+      "cached_input_usd_per_1m": null,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-10-22",
+      "source": "https://console.groq.com/docs/models",
+      "note": null
+    },
+    {
+      "id": "nova-2-lite",
+      "upstream_id": "global.amazon.nova-2-lite-v1:0",
+      "provider": "amazon",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 2.5,
+      "cached_input_usd_per_1m": 0.075,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-22",
+      "source": "AWS Price List API: AmazonBedrock, us-east-1, usage types USE1-Nova2.0Lite-input-tokens-cross-region-global, -output-tokens-cross-region-global, -cache-read-input-token-count-cross-region-global",
+      "note": null
+    },
+    {
+      "id": "nova-2-lite-us",
+      "upstream_id": "us.amazon.nova-2-lite-v1:0",
+      "provider": "amazon",
+      "context_tokens": 1000000,
+      "input_usd_per_1m": 0.33,
+      "output_usd_per_1m": 2.75,
+      "cached_input_usd_per_1m": 0.0825,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-22",
+      "source": "AWS Price List API: AmazonBedrock, us-east-1, usage types USE1-Nova2.0Lite-input-tokens, USE1-Nova2.0Lite-output-tokens, USE1-Nova2.0Lite-cache-read-input-token-count",
+      "note": "US cross-Region inference profile: used for Nova Web Grounding, which AWS supports only with US profiles. Not in Smart Route preferences on its own."
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "upstream_id": "gemini-3-flash-preview",
+      "provider": "google",
+      "context_tokens": 1048576,
+      "input_usd_per_1m": 0.5,
+      "output_usd_per_1m": 3,
+      "cached_input_usd_per_1m": 0.05,
+      "cache_write_usd_per_1m": null,
+      "cache_write_1h_usd_per_1m": null,
+      "long_context_tier": null,
+      "upcoming_prices": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "tools"
+      ],
+      "retires_on": null,
+      "verified_on": "2026-11-19",
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "note": "Gemini API list price; Vertex AI pricing may differ. Preview model; Google recommends gemini-3.6-flash as its replacement."
+    }
+  ]
+}

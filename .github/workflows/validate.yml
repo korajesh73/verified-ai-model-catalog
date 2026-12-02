@@ -1,0 +1,29 @@
+name: Validate Catalog
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON schema and dates
+        run: |
+          python3 - <<'PY'
+          import json, re
+          iso = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+          m = json.load(open("models.json"))
+          r = json.load(open("retirements.json"))
+          assert len(m["models"]) >= 10
+          for item in m["models"]:
+              assert item["id"] and item["provider"]
+              assert item["input_usd_per_1m"] >= 0 and item["output_usd_per_1m"] >= 0
+              assert iso.match(item["verified_on"])
+              if item["retires_on"]:
+                  assert iso.match(item["retires_on"])
+          for item in r["retirements"]:
+              assert item["id"] and item["provider"] and iso.match(item["retires_on"])
+          print(f"OK: {len(m['models'])} models, {len(r['retirements'])} retirements")
+          PY

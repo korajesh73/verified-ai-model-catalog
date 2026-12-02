@@ -1,0 +1,152 @@
+{
+  "schema": "verified-ai-model-retirements-v1",
+  "catalog_version": "2026-11-22",
+  "exported_on": "2026-12-01",
+  "maintained_by": "Sansidera LLC (https://mintk.io)",
+  "retirements": [
+    {
+      "id": "o1-mini",
+      "provider": "openai",
+      "retires_on": "2025-10-27",
+      "status": "retired",
+      "replacement": "o4-mini",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "claude-3-5-sonnet-20240620",
+      "provider": "anthropic",
+      "retires_on": "2025-10-28",
+      "status": "retired",
+      "replacement": "claude-sonnet-5-5",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "id": "claude-3-5-sonnet-20241022",
+      "provider": "anthropic",
+      "retires_on": "2025-10-28",
+      "status": "retired",
+      "replacement": "claude-sonnet-5-5",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "id": "claude-3-opus-20240229",
+      "provider": "anthropic",
+      "retires_on": "2026-01-05",
+      "status": "retired",
+      "replacement": "claude-opus-4-8",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "id": "claude-3-5-haiku-20241022",
+      "provider": "anthropic",
+      "retires_on": "2026-02-19",
+      "status": "retired",
+      "replacement": "claude-haiku-4-5-20251001",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "id": "claude-3-7-sonnet-20250219",
+      "provider": "anthropic",
+      "retires_on": "2026-02-19",
+      "status": "retired",
+      "replacement": "claude-sonnet-5-5",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "provider": "google",
+      "retires_on": "2026-06-01",
+      "status": "retired",
+      "replacement": "gemini-3.6-flash",
+      "source": "https://ai.google.dev/gemini-api/docs/deprecations"
+    },
+    {
+      "id": "gemini-2.0-flash-001",
+      "provider": "google",
+      "retires_on": "2026-06-01",
+      "status": "retired",
+      "replacement": "gemini-3.6-flash",
+      "source": "https://ai.google.dev/gemini-api/docs/deprecations"
+    },
+    {
+      "id": "gpt-4o-2024-05-13",
+      "provider": "openai",
+      "retires_on": "2026-10-23",
+      "status": "retired",
+      "replacement": "gpt-5.6-sol",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "o1",
+      "provider": "openai",
+      "retires_on": "2026-10-23",
+      "status": "retired",
+      "replacement": "gpt-5.6-sol",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "o1-2024-12-17",
+      "provider": "openai",
+      "retires_on": "2026-10-23",
+      "status": "retired",
+      "replacement": "gpt-5.6-sol",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "o1-pro",
+      "provider": "openai",
+      "retires_on": "2026-10-23",
+      "status": "retired",
+      "replacement": "gpt-5.6-sol",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "o3-mini",
+      "provider": "openai",
+      "retires_on": "2026-10-23",
+      "status": "retired",
+      "replacement": "gpt-5.6-sol",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "o3-mini-2025-01-31",
+      "provider": "openai",
+      "retires_on": "2026-10-23",
+      "status": "retired",
+      "replacement": "gpt-5.6-sol",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "gpt-4o-2024-08-06",
+      "provider": "openai",
+      "retires_on": "2027-01-14",
+      "status": "retiring",
+      "replacement": "gpt-6-luna",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "gpt-4o-2024-11-20",
+      "provider": "openai",
+      "retires_on": "2027-01-14",
+      "status": "retiring",
+      "replacement": "gpt-6-luna",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "gpt-4o-mini-2024-07-18",
+      "provider": "openai",
+      "retires_on": "2027-01-14",
+      "status": "retiring",
+      "replacement": "gpt-6-luna",
+      "source": "https://developers.openai.com/api/docs/deprecations/index.html"
+    },
+    {
+      "id": "mistral-medium-3-5",
+      "provider": "mistral",
+      "retires_on": "2027-04-30",
+      "status": "retiring",
+      "replacement": null,
+      "source": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04"
+    }
+  ]
+}

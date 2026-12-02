@@ -1,0 +1,25 @@
+provider,id,upstream_id,context_tokens,input_usd_per_1m,output_usd_per_1m,cached_input_usd_per_1m,cache_write_usd_per_1m,capabilities,retires_on,verified_on,source
+openai,gpt-6.2-astra,gpt-6.2-astra,1050000,8,40,0.4,,text|vision|tools,,2026-11-21,https://developers.openai.com/api/docs/models
+openai,gpt-6.2-sol,gpt-6.2-sol,1050000,2,10,0.1,,text|vision|tools,,2026-11-21,https://developers.openai.com/api/docs/models
+openai,gpt-6.1-terra,gpt-6.1-terra,1050000,1,5,,,text|vision|tools,,2026-10-19,https://developers.openai.com/api/docs/models
+openai,gpt-6-astra,gpt-6-astra,1050000,10,50,1,,text|vision|tools,,2026-11-19,https://developers.openai.com/api/docs/models
+openai,gpt-6.1-sol,gpt-6.1-sol,1050000,2,10,0.1,,text|vision|tools,,2026-11-19,https://developers.openai.com/api/docs/models
+openai,gpt-6-luna,gpt-6-luna,1050000,0.1,0.5,,,text|vision|tools,,2026-10-19,https://developers.openai.com/api/docs/models
+anthropic,claude-opus-5-5,claude-opus-5-5,1000000,4,20,0.2,5,text|vision|tools,,2026-11-19,https://platform.claude.com/docs/en/about-claude/models/overview
+anthropic,claude-sonnet-5-5,claude-sonnet-5-5,1000000,2,10,0.1,2.5,text|vision|tools,,2026-11-19,https://platform.claude.com/docs/en/about-claude/models/overview
+anthropic,claude-haiku-5-5,claude-haiku-5-5,1000000,0.1,0.5,0.01,0.125,text|vision|tools,,2026-11-19,https://platform.claude.com/docs/en/about-claude/models/overview
+google,gemini-4-argon,gemini-4-argon,1048576,4,20,0.2,,text|vision|tools,,2026-11-21,https://cloud.google.com/vertex-ai/generative-ai/pricing
+google,gemini-3.8-flash,gemini-3.8-flash,1048576,0.75,3.75,0.075,,text|vision|tools,,2026-11-21,https://cloud.google.com/vertex-ai/generative-ai/pricing
+google,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1048576,0.3,2.5,0.03,,text|vision|tools,,2026-11-21,https://cloud.google.com/vertex-ai/generative-ai/pricing
+deepseek,deepseek-flash,deepseek-flash,1000000,0.3,1.2,,,text|vision|tools,,2026-10-19,https://api-docs.deepseek.com/quick_start/pricing
+deepseek,deepseek-v4-pro,deepseek-v4-pro,1000000,1.32,3.96,,,text|tools,,2026-10-19,https://api-docs.deepseek.com/quick_start/pricing
+xai,grok-4.7,grok-4.7,500000,2,6,0.5,,text|vision|tools,,2026-11-21,https://docs.x.ai/docs/models
+groq,groq/gpt-oss-120b,openai/gpt-oss-120b,131072,0.15,0.6,,,text,,2026-10-19,https://console.groq.com/docs/models
+mistral,mistral-large-4,mistral-large-4,1000000,0.7,2.1,0.07,,text|vision|tools,,2026-11-21,https://docs.mistral.ai/models/mistral-large-4-0
+mistral,mistral-medium-3-5,mistral-medium-3-5,256000,1.5,7.5,,,text|vision|tools,2027-04-30,2026-10-22,https://docs.mistral.ai/models/mistral-medium-3-5-26-04
+mistral,mistral-small-2603,mistral-small-2603,256000,0.15,0.6,,,text|tools,,2026-10-22,https://docs.mistral.ai/models/mistral-small-4-0-26-03
+mistral,codestral-2508,codestral-2508,128000,0.3,0.9,,,text,,2026-10-22,https://docs.mistral.ai/models/codestral-25-08
+groq,groq/gpt-oss-20b,openai/gpt-oss-20b,131072,0.075,0.3,,,text,,2026-10-22,https://console.groq.com/docs/models
+amazon,nova-2-lite,global.amazon.nova-2-lite-v1:0,1000000,0.3,2.5,0.075,,text|vision,,2026-11-22,"AWS Price List API: AmazonBedrock, us-east-1, usage types USE1-Nova2.0Lite-input-tokens-cross-region-global, -output-tokens-cross-region-global, -cache-read-input-token-count-cross-region-global"
+amazon,nova-2-lite-us,us.amazon.nova-2-lite-v1:0,1000000,0.33,2.75,0.0825,,text|vision,,2026-11-22,"AWS Price List API: AmazonBedrock, us-east-1, usage types USE1-Nova2.0Lite-input-tokens, USE1-Nova2.0Lite-output-tokens, USE1-Nova2.0Lite-cache-read-input-token-count"
+google,gemini-3-flash-preview,gemini-3-flash-preview,1048576,0.5,3,0.05,,text|vision|tools,,2026-11-19,https://ai.google.dev/gemini-api/docs/pricing
