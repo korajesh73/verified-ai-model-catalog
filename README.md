@@ -9,7 +9,7 @@ Every entry is checked directly against the provider's official pricing or depre
 - **License:** MIT
 
 > Maintained from the live catalog of **[MinTK](https://mintk.io/)** — a self-hosted, single-binary Go AI gateway that warns callers before models retire (`X-MinTK-Model-Warning`), cuts wasted JSON/tool tokens losslessly, and reconciles exact provider-reported tokens against cloud bills.
-> Want to see how many tokens your JSON tool payloads waste? Try the 100% client-side **[AI Token Waste Calculator](https://mintk.io/waste.html)** (zero network calls).
+> Want to see how many tokens your JSON tool payloads waste? Try the 100% client-side **[AI Token Waste Calculator](https://mintk.io/waste)** (zero network calls).
 
 ---
 
